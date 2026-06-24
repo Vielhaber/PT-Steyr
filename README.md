@@ -68,62 +68,62 @@
     </div>
 
     <!-- TOP NAVIGATION BAR -->
-    <header class="bg-pine text-linen px-8 py-4 flex flex-col md:flex-row justify-between items-center border-b border-gold/30 shadow-md">
+    <header class="bg-pine text-linen px-6 md:px-10 py-4 flex flex-col sm:flex-row justify-between items-center border-b border-gold/30 shadow-md">
         <div class="flex items-center gap-3">
             <div class="bg-gold text-pine p-2.5 rounded-lg font-outfit font-black text-xl tracking-wider">
                 That's y
             </div>
             <div>
-                <h1 class="font-outfit font-bold text-xl tracking-tight leading-none">Steyr trägt Zukunft</h1>
+                <h1 class="font-outfit font-bold text-xl tracking-tight leading-none text-linen">Steyr trägt Zukunft</h1>
                 <p class="text-xs text-gold font-medium tracking-wide uppercase mt-1">Kooperations-Initiative mit PROTEX</p>
             </div>
         </div>
-        <div class="flex items-center gap-6 mt-4 md:mt-0 text-sm">
+        <div class="flex items-center gap-4 mt-4 sm:mt-0 text-sm">
             <div class="flex gap-2 items-center text-gold bg-pine/50 border border-gold/20 px-3 py-1.5 rounded-full">
                 <i class="fa-solid fa-seedling"></i>
                 <span class="font-semibold text-linen">Klima-Fahrplan 2040</span> Partner
             </div>
-            <div class="text-xs text-linen/70">Stand: Juni 2026</div>
+            <div class="text-xs text-linen/70 hidden md:block">Stand: Juni 2026</div>
         </div>
     </header>
 
     <!-- MAIN BODY -->
-    <main class="flex-grow p-6 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6">
+    <main class="flex-grow p-4 md:p-6 max-w-[1512px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6">
 
-        <!-- LEFT COLUMN: CONTROLS & LIVE CALCULATOR (4 COLS) -->
-        <section class="lg:col-span-4 flex flex-col gap-6">
+        <!-- LEFT COLUMN: CONTROLS & LIVE CALCULATOR (LG: 4 COLS, XL: 3 COLS) -->
+        <section class="lg:col-span-4 xl:col-span-3 flex flex-col gap-6">
             
             <!-- CONTROLLER CARD -->
-            <div class="bg-linen p-6 rounded-2xl shadow-sm border border-slatePine/10">
-                <div class="flex items-center gap-2.5 mb-5 border-b border-slatePine/10 pb-3">
+            <div class="bg-linen p-5 rounded-2xl shadow-sm border border-slatePine/10">
+                <div class="flex items-center gap-2.5 mb-4 border-b border-slatePine/10 pb-3">
                     <i class="fa-solid fa-sliders text-gold text-xl"></i>
-                    <h2 class="font-outfit font-bold text-lg text-pine">Simulations-Parameter</h2>
+                    <h2 class="font-outfit font-bold text-base text-pine">Simulations-Parameter</h2>
                 </div>
-                <p class="text-xs text-slatePine mb-6 leading-relaxed">Verändern Sie die Hebel, um zu sehen, wie sich die Verteilung von PROTEX-Mehrwegtaschen und das Rabattsystem auf Steyr auswirken.</p>
+                <p class="text-xs text-slatePine mb-5 leading-relaxed">Verändern Sie die Hebel, um zu sehen, wie sich die Verteilung von PROTEX-Mehrwegtaschen und das Rabattsystem auf Steyr auswirken.</p>
 
                 <!-- Slider 1: Circulation -->
                 <div class="mb-5">
-                    <div class="flex justify-between text-sm font-medium mb-1">
+                    <div class="flex justify-between text-xs font-semibold mb-1">
                         <span>Aktive Taschen im Umlauf</span>
                         <span id="val-circulation" class="text-gold font-bold">8.000 Stk.</span>
                     </div>
-                    <input type="range" id="input-circulation" min="1000" max="30000" step="500" value="8000" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-2 cursor-pointer">
-                    <div class="flex justify-between text-[10px] text-slatePine/70 mt-1">
+                    <input type="range" id="input-circulation" min="1000" max="30000" step="500" value="8000" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-1.5 cursor-pointer">
+                    <div class="flex justify-between text-[9px] text-slatePine/70 mt-1">
                         <span>1.000</span>
-                        <span>Ziel 2026: 15.000</span>
+                        <span>Ziel: 15.000</span>
                         <span>30.000</span>
                     </div>
                 </div>
 
                 <!-- Slider 2: Reuses per month -->
                 <div class="mb-5">
-                    <div class="flex justify-between text-sm font-medium mb-1">
-                        <span>Nutzungen pro Tasche / Monat</span>
+                    <div class="flex justify-between text-xs font-semibold mb-1">
+                        <span>Nutzungen pro Beutel / Mo.</span>
                         <span id="val-uses" class="text-gold font-bold">4,5 Mal</span>
                     </div>
-                    <input type="range" id="input-uses" min="1" max="10" step="0.5" value="4.5" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-2 cursor-pointer">
-                    <div class="flex justify-between text-[10px] text-slatePine/70 mt-1">
-                        <span>1x (Gelegenheitskauf)</span>
+                    <input type="range" id="input-uses" min="1" max="10" step="0.5" value="4.5" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-1.5 cursor-pointer">
+                    <div class="flex justify-between text-[9px] text-slatePine/70 mt-1">
+                        <span>1x (Gelegenheit)</span>
                         <span>Schnitt: 4x</span>
                         <span>10x (Stammkunde)</span>
                     </div>
@@ -131,139 +131,139 @@
 
                 <!-- Slider 3: Avg Ticket Size -->
                 <div class="mb-5">
-                    <div class="flex justify-between text-sm font-medium mb-1">
-                        <span>Durchschnittlicher Einkauf</span>
+                    <div class="flex justify-between text-xs font-semibold mb-1">
+                        <span>Mittlerer Einkaufswert</span>
                         <span id="val-ticket" class="text-gold font-bold">€ 35,00</span>
                     </div>
-                    <input type="range" id="input-ticket" min="10" max="100" step="5" value="35" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-2 cursor-pointer">
-                    <div class="flex justify-between text-[10px] text-slatePine/70 mt-1">
+                    <input type="range" id="input-ticket" min="10" max="100" step="5" value="35" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-1.5 cursor-pointer">
+                    <div class="flex justify-between text-[9px] text-slatePine/70 mt-1">
                         <span>€ 10</span>
-                        <span>Handels-Schnitt: € 35</span>
+                        <span>Schnitt: € 35</span>
                         <span>€ 100</span>
                     </div>
                 </div>
 
                 <!-- Slider 4: Discount percentage -->
                 <div class="mb-6">
-                    <div class="flex justify-between text-sm font-medium mb-1">
-                        <span>Gewährter Partner-Rabatt</span>
+                    <div class="flex justify-between text-xs font-semibold mb-1">
+                        <span>Partner-Rabatt</span>
                         <span id="val-discount" class="text-gold font-bold">4 %</span>
                     </div>
-                    <input type="range" id="input-discount" min="3" max="5" step="0.5" value="4" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-2 cursor-pointer">
-                    <div class="flex justify-between text-[10px] text-slatePine/70 mt-1">
-                        <span>Mindest-Anreiz (3%)</span>
-                        <span>Maximal-Anreiz (5%)</span>
+                    <input type="range" id="input-discount" min="3" max="5" step="0.5" value="4" class="w-full accent-gold bg-pine/10 rounded-lg appearance-none h-1.5 cursor-pointer">
+                    <div class="flex justify-between text-[9px] text-slatePine/70 mt-1">
+                        <span>Min. Anreiz (3%)</span>
+                        <span>Max. Anreiz (5%)</span>
                     </div>
                 </div>
 
                 <!-- SHARE SCENARIO BUTTON -->
                 <div class="border-t border-slatePine/10 pt-4">
-                    <button id="btn-share" class="w-full bg-gold hover:bg-gold/90 text-pine font-outfit font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md active:scale-[0.98]">
+                    <button id="btn-share" class="w-full bg-gold hover:bg-gold/90 text-pine font-outfit font-bold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md active:scale-[0.98] text-sm">
                         <i class="fa-solid fa-share-nodes"></i> Dieses Szenario teilen
                     </button>
                 </div>
             </div>
 
             <!-- INDIVIDUAL CITIZEN CALCULATOR -->
-            <div class="bg-pine text-linen p-6 rounded-2xl shadow-md relative overflow-hidden">
+            <div class="bg-pine text-linen p-5 rounded-2xl shadow-md relative overflow-hidden">
                 <!-- Hintergrund-Dekoration -->
                 <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-gold/10 rounded-full pointer-events-none"></div>
 
-                <div class="flex items-center gap-2.5 mb-4 border-b border-gold/30 pb-3">
-                    <i class="fa-solid fa-calculator text-gold text-xl"></i>
-                    <h2 class="font-outfit font-bold text-lg text-linen">Mein persönlicher Impact</h2>
+                <div class="flex items-center gap-2.5 mb-3.5 border-b border-gold/30 pb-3">
+                    <i class="fa-solid fa-calculator text-gold text-lg"></i>
+                    <h2 class="font-outfit font-bold text-base text-linen">Mein persönlicher Impact</h2>
                 </div>
-                <p class="text-xs text-linen/80 mb-5 leading-relaxed">Rechnen Sie aus, was Sie persönlich pro Jahr sparen, wenn Sie die PROTEX-Tragetasche konsequent anstelle von Einweg-Papiertüten nutzen.</p>
+                <p class="text-xs text-linen/80 mb-4 leading-relaxed">Gegenüberstellung: Wenn Sie konsequent den PROTEX-Mehrwegbeutel anstelle von Einweg-Papiertaschen nutzen.</p>
 
                 <!-- Input-Feld 1 -->
-                <div class="mb-4">
-                    <label class="block text-xs font-semibold text-gold uppercase tracking-wider mb-1.5">Einkäufe pro Woche</label>
+                <div class="mb-3">
+                    <label class="block text-[10px] font-bold text-gold uppercase tracking-wider mb-1">Einkäufe pro Woche</label>
                     <div class="relative rounded-md shadow-sm">
-                        <input type="number" id="calc-weekly-trips" value="3" min="1" max="21" class="w-full bg-linen/15 text-linen font-bold border border-gold/20 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-gold">
-                        <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-xs text-linen/60">Einkäufe</div>
+                        <input type="number" id="calc-weekly-trips" value="3" min="1" max="21" class="w-full bg-linen/15 text-linen font-bold border border-gold/20 rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-gold">
+                        <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-[10px] text-linen/60">Einkäufe</div>
                     </div>
                 </div>
 
                 <!-- Input-Feld 2 -->
-                <div class="mb-5">
-                    <label class="block text-xs font-semibold text-gold uppercase tracking-wider mb-1.5">Schnitt Einkaufswert (€)</label>
+                <div class="mb-4">
+                    <label class="block text-[10px] font-bold text-gold uppercase tracking-wider mb-1">Schnitt Einkaufswert (€)</label>
                     <div class="relative rounded-md shadow-sm">
-                        <input type="number" id="calc-avg-spend" value="40" min="5" max="500" class="w-full bg-linen/15 text-linen font-bold border border-gold/20 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-gold">
-                        <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-xs text-linen/60">EUR</div>
+                        <input type="number" id="calc-avg-spend" value="40" min="5" max="500" class="w-full bg-linen/15 text-linen font-bold border border-gold/20 rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-gold">
+                        <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-[10px] text-linen/60">EUR</div>
                     </div>
                 </div>
 
                 <!-- Ausgabe der Ergebnisse -->
-                <div class="bg-linen/10 p-4 rounded-xl border border-gold/20">
-                    <div class="grid grid-cols-2 gap-4">
+                <div class="bg-linen/10 p-3.5 rounded-xl border border-gold/20">
+                    <div class="grid grid-cols-2 gap-3">
                         <div>
-                            <span class="block text-[10px] text-gold uppercase font-bold">Ersparnis / Jahr</span>
-                            <span id="personal-savings" class="text-xl font-outfit font-black text-linen">€ 79,20</span>
+                            <span class="block text-[9px] text-gold uppercase font-bold">Ersparnis / Jahr</span>
+                            <span id="personal-savings" class="text-lg font-outfit font-black text-linen">€ 79,20</span>
                         </div>
                         <div>
-                            <span class="block text-[10px] text-gold uppercase font-bold">CO₂ vermieden</span>
-                            <span id="personal-co2" class="text-xl font-outfit font-black text-linen">14,0 kg</span>
+                            <span class="block text-[9px] text-gold uppercase font-bold">CO₂ vermieden</span>
+                            <span id="personal-co2" class="text-lg font-outfit font-black text-linen">14,0 kg</span>
                         </div>
                     </div>
-                    <p class="text-[11px] text-linen/70 mt-3 border-t border-linen/10 pt-2 italic">
-                        <i class="fa-solid fa-gift text-gold mr-1"></i> Entspricht ca. <span id="saved-coffee" class="font-bold">19 gratis Kaffees</span> in Steyrer Partner-Bäckereien!
+                    <p class="text-[10px] text-linen/70 mt-2.5 border-t border-linen/10 pt-2 italic">
+                        <i class="fa-solid fa-gift text-gold mr-1"></i> Entspricht ca. <span id="saved-coffee" class="font-bold">19 gratis Kaffees</span> am Stadtplatz!
                     </p>
                 </div>
             </div>
 
         </section>
 
-        <!-- RIGHT COLUMN: KEY METRICS & INTERACTIVE CHARTS (8 COLS) -->
-        <section class="lg:col-span-8 flex flex-col gap-6">
+        <!-- RIGHT COLUMN: KEY METRICS & INTERACTIVE CHARTS (LG: 8 COLS, XL: 9 COLS) -->
+        <section class="lg:col-span-8 xl:col-span-9 flex flex-col gap-6">
             
             <!-- ROW 1: KEY ENVIRONMENTAL & ECONOMIC METRICS -->
             <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
                 
                 <!-- Card 1: Vermiedene Einwegtüten -->
-                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between">
+                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between min-h-[140px]">
                     <div class="flex justify-between items-start">
-                        <span class="text-xs uppercase font-extrabold tracking-wider text-slatePine">Einwegtüten vermieden</span>
-                        <div class="bg-pine/10 text-pine p-1.5 rounded-lg text-sm"><i class="fa-solid fa-trash-arrow-up"></i></div>
+                        <span class="text-[10px] uppercase font-extrabold tracking-wider text-slatePine">Einwegtüten vermieden</span>
+                        <div class="bg-pine/10 text-pine w-8 h-8 flex items-center justify-center rounded-lg text-sm"><i class="fa-solid fa-trash-arrow-up"></i></div>
                     </div>
-                    <div class="mt-4">
-                        <h3 id="metric-bags" class="font-outfit font-black text-3xl text-pine tracking-tight">432.000</h3>
-                        <p class="text-xs text-slatePine mt-1">Plastik- &amp; Papiermüll eingespart</p>
+                    <div class="mt-3">
+                        <h3 id="metric-bags" class="font-outfit font-black text-2xl xl:text-3xl text-pine tracking-tight">432.000</h3>
+                        <p class="text-[11px] text-slatePine mt-0.5">Plastik- &amp; Papiermüll eingespart</p>
                     </div>
                 </div>
 
                 <!-- Card 2: CO2-Einsparung -->
-                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between">
+                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between min-h-[140px]">
                     <div class="flex justify-between items-start">
-                        <span class="text-xs uppercase font-extrabold tracking-wider text-slatePine">CO₂-Einsparung</span>
-                        <div class="bg-mint/10 text-mint p-1.5 rounded-lg text-sm"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                        <span class="text-[10px] uppercase font-extrabold tracking-wider text-slatePine">CO₂-Einsparung</span>
+                        <div class="bg-mint/10 text-mint w-8 h-8 flex items-center justify-center rounded-lg text-sm"><i class="fa-solid fa-cloud-arrow-down"></i></div>
                     </div>
-                    <div class="mt-4">
-                        <h3 id="metric-co2" class="font-outfit font-black text-3xl text-pine tracking-tight">38.880 kg</h3>
-                        <p class="text-xs text-slatePine mt-1">Äquivalent zu ca. 1.550 Bäumen</p>
+                    <div class="mt-3">
+                        <h3 id="metric-co2" class="font-outfit font-black text-2xl xl:text-3xl text-pine tracking-tight">38.880 kg</h3>
+                        <p class="text-[11px] text-slatePine mt-0.5">Äquivalent zu ca. 1.550 Bäumen</p>
                     </div>
                 </div>
 
                 <!-- Card 3: Regionale Wertschöpfung -->
-                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between">
+                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between min-h-[140px]">
                     <div class="flex justify-between items-start">
-                        <span class="text-xs uppercase font-extrabold tracking-wider text-slatePine">Wertschöpfung Steyr</span>
-                        <div class="bg-gold/25 text-pine p-1.5 rounded-lg text-sm"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <span class="text-[10px] uppercase font-extrabold tracking-wider text-slatePine">Wertschöpfung Steyr</span>
+                        <div class="bg-gold/25 text-pine w-8 h-8 flex items-center justify-center rounded-lg text-sm"><i class="fa-solid fa-hand-holding-dollar"></i></div>
                     </div>
-                    <div class="mt-4">
-                        <h3 id="metric-finance" class="font-outfit font-black text-3xl text-pine tracking-tight">€ 712.800</h3>
-                        <p class="text-xs text-slatePine mt-1">Eingespartes Budget &amp; Rabatte</p>
+                    <div class="mt-3">
+                        <h3 id="metric-finance" class="font-outfit font-black text-2xl xl:text-3xl text-pine tracking-tight">€ 712.800</h3>
+                        <p class="text-[11px] text-slatePine mt-0.5">Eingespartes Budget &amp; Rabatte</p>
                     </div>
                 </div>
 
                 <!-- Card 4: Soziale Arbeitsstunden -->
-                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between">
+                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between min-h-[140px]">
                     <div class="flex justify-between items-start">
-                        <span class="text-xs uppercase font-extrabold tracking-wider text-slatePine">Inklusions-Arbeit</span>
-                        <div class="bg-pine/10 text-pine p-1.5 rounded-lg text-sm"><i class="fa-solid fa-people-carry-box"></i></div>
+                        <span class="text-[10px] uppercase font-extrabold tracking-wider text-slatePine">Inklusions-Arbeit</span>
+                        <div class="bg-pine/10 text-pine w-8 h-8 flex items-center justify-center rounded-lg text-sm"><i class="fa-solid fa-people-carry-box"></i></div>
                     </div>
-                    <div class="mt-4">
-                        <h3 id="metric-social" class="font-outfit font-black text-3xl text-pine tracking-tight">160 Std.</h3>
-                        <p class="text-xs text-slatePine mt-1">Integrative PROTEX Arbeitsstunden</p>
+                    <div class="mt-3">
+                        <h3 id="metric-social" class="font-outfit font-black text-2xl xl:text-3xl text-pine tracking-tight">160 Std.</h3>
+                        <p class="text-[11px] text-slatePine mt-0.5">Gemeinnützige Integrationsstunden</p>
                     </div>
                 </div>
 
@@ -274,28 +274,28 @@
                 
                 <!-- Line Chart: Trend Over 12 Months -->
                 <div class="xl:col-span-7 bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm">
-                    <div class="flex justify-between items-center mb-4 border-b border-slatePine/10 pb-2">
+                    <div class="flex justify-between items-center mb-3 border-b border-slatePine/10 pb-2">
                         <div>
-                            <h3 class="font-outfit font-bold text-base text-pine">Jahresprojektion: Einwegtüten-Einsparung</h3>
-                            <p class="text-[10px] text-slatePine">Verlauf der vermiedenen Tüten im Jahresverlauf</p>
+                            <h3 class="font-outfit font-bold text-sm md:text-base text-pine">Jahresprojektion: Einwegtüten-Einsparung</h3>
+                            <p class="text-[9px] text-slatePine">Müllvermeidungsszenario im Verlauf der Monate</p>
                         </div>
-                        <span class="text-xs font-semibold bg-pine/5 text-pine px-2 py-1 rounded">Interaktiv</span>
+                        <span class="text-[10px] font-semibold bg-pine/5 text-pine px-2 py-0.5 rounded">Interaktiv</span>
                     </div>
-                    <div class="h-[240px] relative">
+                    <div class="h-[230px] relative">
                         <canvas id="trendChart"></canvas>
                     </div>
                 </div>
 
                 <!-- Doughnut Chart: Industry distribution of discount usage -->
                 <div class="xl:col-span-5 bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm">
-                    <div class="flex justify-between items-center mb-4 border-b border-slatePine/10 pb-2">
+                    <div class="flex justify-between items-center mb-3 border-b border-slatePine/10 pb-2">
                         <div>
-                            <h3 class="font-outfit font-bold text-base text-pine">Verteilung der Bürger-Ersparnisse</h3>
-                            <p class="text-[10px] text-slatePine">Wo die 3-5% Rabatte am meisten genutzt werden</p>
+                            <h3 class="font-outfit font-bold text-sm md:text-base text-pine">Verteilung der Bürger-Ersparnisse</h3>
+                            <p class="text-[9px] text-slatePine">Sektoren, in denen die Rabatte genutzt werden</p>
                         </div>
-                        <span class="text-xs font-semibold bg-gold/20 text-pine px-2 py-1 rounded">Sektoren</span>
+                        <span class="text-[10px] font-semibold bg-gold/20 text-pine px-2 py-0.5 rounded">Sektoren</span>
                     </div>
-                    <div class="h-[240px] relative flex justify-center items-center">
+                    <div class="h-[230px] relative flex justify-center items-center">
                         <canvas id="sectorChart"></canvas>
                     </div>
                 </div>
@@ -303,57 +303,57 @@
             </div>
 
             <!-- ROW 3: LOCAL LEADERBOARD & RETAILER PERSPECTIVE -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-6">
                 
                 <!-- Leaderboard of Local Businesses -->
-                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm">
-                    <h3 class="font-outfit font-bold text-base text-pine mb-4 flex items-center gap-2">
-                        <i class="fa-solid fa-trophy text-gold"></i> Top-Beitragende Partner (Steyr Altstadt)
+                <div class="bg-linen p-5 rounded-2xl border border-slatePine/10 shadow-sm flex flex-col justify-between">
+                    <h3 class="font-outfit font-bold text-sm md:text-base text-pine mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-trophy text-gold"></i> Top-Partner im Fokus (Steyr Altstadt)
                     </h3>
                     
-                    <div class="space-y-3.5">
+                    <div class="space-y-3">
                         <!-- Partner 1 -->
                         <div class="flex justify-between items-center border-b border-slatePine/5 pb-2">
                             <div class="flex items-center gap-2.5">
-                                <span class="font-outfit font-extrabold text-sm text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">1</span>
+                                <span class="font-outfit font-extrabold text-xs text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">1</span>
                                 <div>
                                     <h4 class="text-xs font-bold">Altstadt-Bäcker Brandl</h4>
-                                    <p class="text-[10px] text-slatePine">Lebensmittel &amp; Backwaren</p>
+                                    <p class="text-[9px] text-slatePine">Lebensmittel &amp; Backwaren</p>
                                 </div>
                             </div>
                             <div class="text-right">
                                 <span class="text-xs font-black block text-pine" id="lead-1-bags">43.200</span>
-                                <span class="text-[9px] text-mint uppercase font-bold"><i class="fa-solid fa-caret-up mr-0.5"></i> Aktivster Partner</span>
+                                <span class="text-[8px] text-mint uppercase font-bold"><i class="fa-solid fa-caret-up mr-0.5"></i> Aktivster Partner</span>
                             </div>
                         </div>
 
                         <!-- Partner 2 -->
                         <div class="flex justify-between items-center border-b border-slatePine/5 pb-2">
                             <div class="flex items-center gap-2.5">
-                                <span class="font-outfit font-extrabold text-sm text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">2</span>
+                                <span class="font-outfit font-extrabold text-xs text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">2</span>
                                 <div>
                                     <h4 class="text-xs font-bold">Intersport Steyr</h4>
-                                    <p class="text-[10px] text-slatePine">Sportbekleidung &amp; Zubehör</p>
+                                    <p class="text-[9px] text-slatePine">Sportbekleidung &amp; Zubehör</p>
                                 </div>
                             </div>
                             <div class="text-right">
                                 <span class="text-xs font-black block text-pine" id="lead-2-bags">30.240</span>
-                                <span class="text-[9px] text-slatePine font-semibold">5% Rabatt-Stufe</span>
+                                <span class="text-[8px] text-slatePine font-semibold">5% Rabatt-Stufe</span>
                             </div>
                         </div>
 
                         <!-- Partner 3 -->
                         <div class="flex justify-between items-center border-b border-slatePine/5 pb-2">
                             <div class="flex items-center gap-2.5">
-                                <span class="font-outfit font-extrabold text-sm text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">3</span>
+                                <span class="font-outfit font-extrabold text-xs text-gold bg-pine text-center rounded-md w-6 h-6 flex items-center justify-center">3</span>
                                 <div>
                                     <h4 class="text-xs font-bold">Kaufhaus Steyrer-Gwand</h4>
-                                    <p class="text-[10px] text-slatePine">Modegeschäft am Stadtplatz</p>
+                                    <p class="text-[9px] text-slatePine">Modegeschäft am Stadtplatz</p>
                                 </div>
                             </div>
                             <div class="text-right">
                                 <span class="text-xs font-black block text-pine" id="lead-3-bags">25.920</span>
-                                <span class="text-[9px] text-slatePine font-semibold">Regionaler Hero</span>
+                                <span class="text-[8px] text-slatePine font-semibold">Regionaler Hero</span>
                             </div>
                         </div>
                     </div>
@@ -362,20 +362,20 @@
                 <!-- Strategic Win-Win for Retailers -->
                 <div class="bg-cardBg p-5 rounded-2xl border border-slatePine/15 shadow-sm flex flex-col justify-between">
                     <div>
-                        <h3 class="font-outfit font-bold text-base text-pine mb-2 flex items-center gap-2">
+                        <h3 class="font-outfit font-bold text-sm md:text-base text-pine mb-1.5 flex items-center gap-2">
                             <i class="fa-solid fa-handshake-angle text-gold"></i> Warum Händler mitmachen
                         </h3>
-                        <p class="text-xs text-slatePine leading-relaxed mb-4">
-                            Händler sparen sich die Kosten für teure Einweg-Papiertaschen (~€0,15 - €0,30 pro Stück). Durch die Weitergabe dieses Budgets als <strong>3-5% Rabatt</strong> an Kunden mit der PROTEX-Tasche entsteht eine extrem loyale Kundenbindung bei <strong>Null Mehrkosten</strong> für das Geschäft!
+                        <p class="text-xs text-slatePine leading-relaxed mb-3">
+                            Händler sparen sich die Kosten für teure Einweg-Papiertaschen (~€0,15 bis €0,30 pro Stück). Durch die Weiterleitung dieses Budgets als <strong>3–5% Rabatt</strong> an Kunden mit der PROTEX-Tasche entsteht eine treue Kundenbindung bei <strong>Null Mehrkosten</strong>!
                         </p>
                     </div>
-                    <div class="bg-linen p-3.5 rounded-xl border border-slatePine/10">
+                    <div class="bg-linen p-3 rounded-xl border border-slatePine/10">
                         <div class="flex items-center gap-3">
-                            <div class="text-gold text-2xl"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="text-gold text-xl"><i class="fa-solid fa-chart-line"></i></div>
                             <div>
                                 <h4 class="text-xs font-bold text-pine">Frequenz-Effekt am Stadtplatz</h4>
                                 <p class="text-[10px] text-slatePine leading-normal">
-                                    Teilnehmende Geschäfte berichten von durchschnittlich <strong>+6,5% mehr</strong> Wiederholungskäufen durch umweltbewusste Stammkunden.
+                                    Teilnehmende Geschäfte können ein Minimum von <strong>+6,5%</strong> an zusätzlichen Wiederholungskäufen durch umweltbewusste Stammkunden erwarten.
                                 </p>
                             </div>
                         </div>
@@ -389,11 +389,11 @@
     </main>
 
     <!-- TRIPLE BOTTOM LINE BRAND FOOTER -->
-    <footer class="bg-pine text-linen/70 py-6 px-8 border-t border-gold/30 text-center text-xs mt-12">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+    <footer class="bg-pine text-linen/70 py-6 px-6 border-t border-gold/30 text-center text-xs mt-12">
+        <div class="max-w-[1512px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-3 text-left">
                 <span class="font-outfit font-black text-linen tracking-widest text-lg border-r border-linen/20 pr-3">That's y</span>
-                <span class="text-xs text-linen/60">Ein Vorzeigeprojekt für die kreislauffähige &amp; soziale Kreislaufwirtschaft in Oberösterreich.</span>
+                <span class="text-xs text-linen/60">Ein Vorzeigeprojekt für eine kreislauffähige &amp; soziale Kreislaufwirtschaft in Oberösterreich.</span>
             </div>
             <div class="flex gap-4">
                 <a href="#" class="hover:text-gold transition-colors">Nachhaltigkeits-Statut</a>
@@ -587,10 +587,10 @@
                     datasets: [{
                         label: 'Eingesparte Einwegbeutel',
                         borderColor: '#1A2F1C', 
-                        backgroundColor: 'rgba(212, 163, 115, 0.1)', 
+                        backgroundColor: 'rgba(212, 163, 115, 0.07)', 
                         fill: true,
                         tension: 0.3,
-                        borderWidth: 3,
+                        borderWidth: 2.5,
                         data: []
                     }]
                 },
@@ -603,12 +603,12 @@
                     scales: {
                         y: {
                             beginAtZero: true,
-                            grid: { color: 'rgba(74, 93, 78, 0.1)' },
-                            ticks: { font: { family: 'Plus Jakarta Sans', size: 10 } }
+                            grid: { color: 'rgba(74, 93, 78, 0.08)' },
+                            ticks: { font: { family: 'Plus Jakarta Sans', size: 9 } }
                         },
                         x: {
                             grid: { display: false },
-                            ticks: { font: { family: 'Plus Jakarta Sans', size: 10 } }
+                            ticks: { font: { family: 'Plus Jakarta Sans', size: 9 } }
                         }
                     }
                 }
@@ -638,7 +638,7 @@
                     datasets: [{
                         data: [],
                         backgroundColor: ['#1A2F1C', '#D4A373', '#4A5D4E', '#10B981'],
-                        borderWidth: 2,
+                        borderWidth: 1.5,
                         borderColor: '#FAF9F6'
                     }]
                 },
@@ -649,9 +649,9 @@
                         legend: {
                             position: 'bottom',
                             labels: {
-                                font: { family: 'Plus Jakarta Sans', size: 10 },
-                                boxWidth: 12,
-                                padding: 15
+                                font: { family: 'Plus Jakarta Sans', size: 9 },
+                                boxWidth: 10,
+                                padding: 12
                             }
                         }
                     }
